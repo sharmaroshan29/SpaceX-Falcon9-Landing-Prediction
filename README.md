@@ -24,11 +24,3 @@ This project predicts whether a SpaceX Falcon 9 first-stage booster will land su
    * All 4 classification models achieved an identical test accuracy of **83.3%**.
    * **Logistic Regression** and **Support Vector Machine (Sigmoid Kernel)** were selected as the optimal models due to low model variance and stability on small datasets.
 
----
-
-## 📁 Repository Structure
-```text
-├── notebooks/            # Jupyter notebooks covering API extraction to ML modeling
-├── dataset/              # Cleaned datasets used for EDA and ML
-├── presentation/         # Final PowerPoint / PDF presentation slides
-└── README.md             # Project documentation
